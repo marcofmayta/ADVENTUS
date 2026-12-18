@@ -1,21 +1,41 @@
 # ADVENTUS — Ven, Señor Jesús
 
-Una enciclopedia en español para comprender y vivir el Adviento desde la Escritura, la liturgia y la tradición católica. Incluye lecturas de los domingos, antífonas, corona interactiva, biblioteca e itinerario personal de 2026.
+**Dios viene. Aprendamos a esperarlo.**
 
-**Autor: Marco Mayta**
+Adventus es un espacio de lectura, formación y oración dedicado al Adviento según la Iglesia católica. Reúne sus fundamentos bíblicos, históricos, teológicos y litúrgicos, junto con propuestas para vivir este tiempo en la vida cotidiana.
 
-## Abrir
+Está pensado para quienes se acercan por primera vez al Adviento, para familias y catequistas, y para quienes desean profundizar en el misterio de Cristo: su venida en la historia, su presencia entre nosotros y la esperanza de su retorno glorioso.
 
-Abra `index.html` con doble clic, o directamente `docs/index.html`. El contenido y las funciones locales están disponibles sin conexión. No requiere instalación, compilación ni servidor.
+## Comprender la espera
 
-## GitHub Pages
+Los capítulos recorren la historia de la salvación, las promesas de los profetas, la Encarnación, la esperanza cristiana y el lugar de María, Juan el Bautista y san José. También explican la celebración del Adviento en el rito romano, sus símbolos y sus expresiones de piedad popular, con una mirada a las tradiciones del Perú y del mundo andino.
 
-El sitio listo para publicar está en **`docs/`**. En el repositorio, seleccione **Settings → Pages → Deploy from a branch**, elija la rama correspondiente y la carpeta **`/docs`**. También puede copiar únicamente el contenido de `docs/` a un alojamiento estático.
+La lectura puede seguirse por temas o como un tratado completo. Los niveles de Catequesis, Formación y Teología ofrecen distintas orientaciones para acercarse al contenido, sin restringir el acceso a las explicaciones más profundas.
 
-[Guía oficial de publicación en GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+## Acompañar cada día
 
-Todas las rutas internas son relativas y admiten la publicación en un subdirectorio. El sitio utiliza exclusivamente HTML, CSS y JavaScript nativos. Los enlaces a fuentes externas requieren conexión. No se ha realizado ninguna publicación externa.
+- **Los cuatro domingos:** referencias bíblicas, meditaciones, preguntas y gestos para llevar la lectura a la vida.
+- **La corona de Adviento:** una ilustración interactiva para contemplar la luz que crece a lo largo de la espera.
+- **Las antífonas mayores:** siete invocaciones a Cristo, del 17 al 23 de diciembre, con sus fundamentos bíblicos y oraciones meditativas.
+- **El itinerario personal:** veintiséis días de lectura y compromisos sencillos para el Adviento de 2026.
+- **La oración y la caridad:** lectio divina, examen de conciencia y propuestas para reconocer a Cristo en el prójimo.
 
-Los originales y los registros de revisión se conservan fuera de `docs/`; no forman parte del sitio de GitHub Pages. El archivo `.gitignore` los excluye de nuevas incorporaciones al repositorio.
+## Seguir aprendiendo
 
-El proyecto es un recurso formativo independiente. Las preferencias y el itinerario permanecen en el navegador, sin cuentas ni analítica.
+El buscador permite encontrar temas y referencias bíblicas. El glosario explica los términos teológicos; las preguntas frecuentes aclaran dudas sobre la liturgia y las costumbres. La biblioteca reúne documentos de la Iglesia y lecturas para ampliar el estudio. Los cuestionarios ayudan a repasar lo leído con explicaciones y enlaces a los capítulos correspondientes.
+
+La edición de referencia corresponde al **Adviento de 2026, ciclo B, año litúrgico 2026–2027**. La exploración de fechas de otros años no sustituye sus calendarios ni sus lecturas propias.
+
+## Una lectura personal y respetuosa
+
+Adventus distingue la doctrina católica, las normas litúrgicas, la reflexión espiritual y las tradiciones populares. La corona, los nombres de sus velas y las prácticas familiares acompañan la fe sin convertirse en obligaciones universales. El itinerario propone pasajes para la meditación personal y no reemplaza el Leccionario de la Misa.
+
+Las preferencias de lectura y las marcas del itinerario permanecen en el navegador. No se requieren cuentas ni se utiliza analítica. El progreso es una ayuda para organizar la propia lectura, no una medida de la vida espiritual.
+
+Este es un recurso formativo independiente: no representa oficialmente a la Iglesia ni sustituye la liturgia o las orientaciones de cada comunidad.
+
+---
+
+Autor: Marco Mayta
+
+«Nuestro corazón está inquieto hasta que descanse en ti (san agustin)».
