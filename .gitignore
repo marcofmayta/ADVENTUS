@@ -1,0 +1,7 @@
+# Fuentes y comprobaciones locales; la publicación se sirve desde docs/.
+/editorial/
+/pruebas/
+/CONTENIDO_ADVIENTO.md
+/a.ipynb
+__pycache__/
+*.pyc
